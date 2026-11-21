@@ -3,9 +3,9 @@
 class Structure < Formula
   desc "Command-line tool alone, for Linux or a Mac without the app"
   homepage "https://runstructure.com"
-  url "https://github.com/runstructure/structure/releases/download/build-2026-11-19/structure-macos-arm64.tar.gz"
-  version "2026-11-19"
-  sha256 "d103cf40114db94737f1b6e742101840803a19a04a33c293c552c0d6166fc273"
+  url "https://github.com/runstructure/structure/releases/download/build-2026-11-21/structure-macos-arm64.tar.gz"
+  version "2026-11-21"
+  sha256 "9cd73d882077faab511290036aaaea5c289ea4b1de79e27437eff2abd356f02d"
   license "MIT"
 
   depends_on arch: :arm64
