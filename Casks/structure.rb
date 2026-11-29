@@ -1,6 +1,6 @@
 cask "structure" do
-  version "2026-11-27"
-  sha256 "ac8140c71bba884fb9ebf087a358e8c014308e3151bd1795721a388fa487c001"
+  version "2026-11-28"
+  sha256 "4311bcef3abcc9c08600eaf49da8d450b44a6e88c2e69f6cd406b9827fc81385"
 
   url "https://github.com/runstructure/structure/releases/download/build-#{version}/Structure-macos.zip"
   name "Structure"
